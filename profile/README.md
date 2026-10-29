@@ -67,5 +67,5 @@ Every decision worth keeping is an [ADR](https://arffornia.github.io/docs/decisi
 [Read the docs](https://arffornia.github.io/docs/) ·
 [Contribution guide](https://arffornia.github.io/docs/contributing/) ·
 [Good first issues](https://github.com/search?q=org%3AArffornia+label%3A%22good+first+issue%22+state%3Aopen&type=issues) ·
-[Roadmap board](https://github.com/orgs/Arffornia/projects) ·
+[Roadmap board](https://github.com/orgs/Arffornia/projects/3) ·
 [Report a vulnerability](https://github.com/Arffornia/.github/blob/main/SECURITY.md)
