@@ -30,6 +30,12 @@ platform they run on.
 
 ### The ecosystem
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arffornia/docs/main/profile/ecosystem.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arffornia/docs/main/profile/ecosystem.light.svg">
+  <img alt="The Arffornia ecosystem: Play, Build and Run" src="https://raw.githubusercontent.com/Arffornia/docs/main/profile/ecosystem.dark.svg" width="100%">
+</picture>
+
 | Repository | What it does | Built with |
 |---|---|---|
 | [**Website**](https://github.com/Arffornia/Arffornia_Website) | Accounts, shop, votes, progression editor, and the API everything else calls | Laravel · Postgres |
