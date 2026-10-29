@@ -33,7 +33,7 @@ platform they run on.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arffornia/docs/main/profile/ecosystem.dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arffornia/docs/main/profile/ecosystem.light.svg">
-  <img alt="The Arffornia ecosystem: Play (launcher, website, sign-in theme), Game (mod, provisioning, proxy) and Toolkit (Nexus libraries, docs and Noodle, agent kit), all running on MaaS, Minecraft as a Service" src="https://raw.githubusercontent.com/Arffornia/docs/main/profile/ecosystem.dark.svg" width="100%">
+  <img alt="The Arffornia ecosystem: Play (launcher, website, sign-in pages) and Game (mod, provisioning, votes) plug into Arffornia, built with the Toolkit (Nexus libraries, docs and Noodle, agent kit), and all of it runs on MaaS, Minecraft as a Service" src="https://raw.githubusercontent.com/Arffornia/docs/main/profile/ecosystem.dark.svg" width="100%">
 </picture>
 
 | Repository | What it does | Built with |
@@ -41,9 +41,9 @@ platform they run on.
 | [**Arffornia Website**](https://github.com/Arffornia/Arffornia_Website) | Accounts, shop, votes, progression editor, and the API everything else calls | Laravel · Postgres |
 | [**Arffornia Launcher**](https://github.com/Arffornia/Arffornia_Launcher_V.5.2) | Microsoft login, Java and modpack install, shaders, one-click play | Electron · Vue |
 | [**Arffornia Mod**](https://github.com/Arffornia/Arffornia_Mods) | Progression graph, Space Elevator, Crafter and the machines to come | NeoForge · Java 21 |
-| [**Arffornia Proxy**](https://github.com/Arffornia/Arffornia_Proxy) | Forwards votes from server lists to the website | Velocity |
+| [**Arffornia Proxy**](https://github.com/Arffornia/Arffornia_Proxy) | Votes: forwards votes from server lists to the website | Velocity |
 | [**Arffornia Provisioning**](https://github.com/Arffornia/Arffornia_Provisioning) | The modpack definition and the updater that applies it to servers | TypeScript · Docker |
-| [**Keycloak theme**](https://github.com/Arffornia/keycloak-theme-arffornia) | The sign-in pages, in Arffornia colours | Keycloak |
+| [**Sign-in**](https://github.com/Arffornia/keycloak-theme-arffornia) | The Arffornia account pages (Keycloak theme) | Keycloak |
 | **Nexus libraries**: [Mods](https://github.com/Arffornia/Nexus_Mods) · [Java](https://github.com/Arffornia/Nexus_Java) · [Logger](https://github.com/Arffornia/Nexus_Logger) · [Saver](https://github.com/Arffornia/Nexus_Saver) | Our own mod sync, Java install, logging and settings libraries, used by the launcher | TypeScript · npm |
 | [**Arffornia Docs**](https://github.com/Arffornia/docs) + [**Noodle**](https://github.com/TheGostsniperfr/Noodle) | Architecture, decisions and the contribution guide, with diagrams as code | MkDocs · Noodle |
 | [**Agent Kit**](https://github.com/Arffornia/agent-kit) | The AI agent harness the project is built with | |
