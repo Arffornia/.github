@@ -4,7 +4,7 @@ labels: ["type: bug"]
 body:
   - type: textarea
     id: what
-    attributes: {label: What happened?, description: "What you did, what you expected, what you got."}
+    attributes: {label: "What happened?", description: "What you did, what you expected, what you got."}
     validations: {required: true}
   - type: textarea
     id: repro
